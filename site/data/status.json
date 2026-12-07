@@ -1,68 +1,136 @@
 {
-  "actionRunNumber": "24",
-  "actionRunUrl": "https://github.com/nanhopper/catabox/actions/runs/46468026171",
+  "actionRunNumber": "25",
+  "actionRunUrl": "https://github.com/nanhopper/catabox/actions/runs/47874378912",
   "baseline": false,
-  "catalogGeneratedAt": "2026-11-30T16:58:50.235Z",
-  "catalogHash": "3f1a17bead7ba07f4821b6f284dde74f986b256e8836510189a8428656acfde4",
+  "catalogGeneratedAt": "2026-12-07T17:05:18.139Z",
+  "catalogHash": "1400ca6b606a4434f360058d777ce9f72c585ba7080b8f8df329df5a55598dcd",
   "changed": true,
   "errors": [],
   "eventCounts": {
-    "added": 2,
-    "platform_added": 2,
-    "platform_removed": 3,
-    "tier_added": 1
+    "added": 7,
+    "platform_added": 9,
+    "removed": 8,
+    "tier_added": 3
   },
   "familyChanged": true,
   "familyEventCounts": {
-    "added": 2,
-    "platform_added": 2,
-    "platform_removed": 3,
-    "tier_added": 1
+    "added": 7,
+    "platform_added": 9,
+    "removed": 8,
+    "tier_added": 3
   },
-  "familyHash": "72f4e77c70f46e78498d6792bb3108bbb7b789e90ddd790b00d13d0720b030ac",
-  "generatedAt": "2026-11-30T16:58:50.235Z",
+  "familyHash": "567bfadf3beef7870b0d57ea27bfeb50ba38cc1f1f510d9df2420d34f71bfcbe",
+  "generatedAt": "2026-12-07T17:05:18.139Z",
   "language": "en-us",
-  "lastGoodCatalogHash": "139b5fb1a3599e52f351037a4fe1aa15caac24b0cf77f284af2e78fc8b0da405",
-  "lastGoodGeneratedAt": "2026-11-23T16:01:55.246Z",
-  "leavingSoonAdded": [],
-  "leavingSoonTotal": 8,
+  "lastGoodCatalogHash": "3f1a17bead7ba07f4821b6f284dde74f986b256e8836510189a8428656acfde4",
+  "lastGoodGeneratedAt": "2026-11-30T16:58:50.235Z",
+  "leavingSoonAdded": [
+    {
+      "familyId": "family-e8e9dbae442a9c3e9b4188d0ede31e9d6fcc22dba80fca94fb3966bd003e8c22",
+      "platforms": [
+        "console",
+        "pc"
+      ],
+      "title": "Clone Drone in the Danger Zone",
+      "variantIds": [
+        "9NKHKBQJSSC3"
+      ]
+    },
+    {
+      "familyId": "family-7f714efbdb1a08a7088ffd9d8fd2db983e29ab2aba4c20e602369af50234f553",
+      "platforms": [
+        "console",
+        "pc"
+      ],
+      "title": "For The King II",
+      "variantIds": [
+        "9NVC9KWJVLT0"
+      ]
+    },
+    {
+      "familyId": "family-47a44135674331a8c7308fc780ead5dbdaae29953cf164ceb1079d938dd7d9d6",
+      "platforms": [
+        "console",
+        "pc"
+      ],
+      "title": "A Game About Digging A Hole™",
+      "variantIds": [
+        "9NGLST31DG26"
+      ]
+    },
+    {
+      "familyId": "family-3e11d549b8a533ae5ede7966c7eae2bc71a3ee8a2c8261945de38b9bc5e08162",
+      "platforms": [
+        "console",
+        "pc"
+      ],
+      "title": "Lost Records: Bloom & Rage",
+      "variantIds": [
+        "9N3F1LW9HC6C"
+      ]
+    },
+    {
+      "familyId": "family-0137f13aa467e210a40f99990606d563c6489307e790335ee93177736aa110b3",
+      "platforms": [
+        "console",
+        "pc"
+      ],
+      "title": "Monster Sanctuary",
+      "variantIds": [
+        "9MZNS9NZ97PF",
+        "9PBWWQGXVMKC"
+      ]
+    },
+    {
+      "familyId": "family-df1d6de99ce1bff5bcf809eaea7ba9bc8b27868f260494f074b50bcf43e84269",
+      "platforms": [
+        "console",
+        "pc"
+      ],
+      "title": "Symphonia 𝄞",
+      "variantIds": [
+        "9NBLHDB0WLHZ"
+      ]
+    }
+  ],
+  "leavingSoonTotal": 6,
   "market": "FR",
   "productChanged": true,
   "productEventCounts": {
-    "added": 2,
-    "platform_added": 2,
-    "platform_removed": 3,
-    "tier_added": 1
+    "added": 7,
+    "platform_added": 9,
+    "removed": 9,
+    "tier_added": 3
   },
-  "productTotal": 895,
+  "productTotal": 893,
   "sourceHealth": {
     "displayCatalog": {
       "missingProductIds": [],
-      "requested": 895,
-      "returned": 895,
+      "requested": 893,
+      "returned": 893,
       "status": "ok"
     },
     "leavingSoon": [
       {
-        "count": 8,
+        "count": 6,
         "platform": "console",
-        "sourceCount": 8,
+        "sourceCount": 6,
         "status": "ok",
         "url": "https://catalog.gamepass.com/sigls/v2?id=393f05bf-e596-4ef6-9487-6d4fa0eab987&language=en-us&market=FR"
       },
       {
-        "count": 8,
+        "count": 6,
         "platform": "pc",
-        "sourceCount": 8,
+        "sourceCount": 6,
         "status": "ok",
         "url": "https://catalog.gamepass.com/sigls/v2?id=cc7fc951-d00f-410e-9e02-5e4628e04163&language=en-us&market=FR"
       }
     ],
     "sigls": [
       {
-        "count": 624,
+        "count": 621,
         "platform": "console",
-        "sourceCount": 624,
+        "sourceCount": 621,
         "status": "ok",
         "tier": "ultimate",
         "url": "https://catalog.gamepass.com/sigls/v3?id=97c6c862-d28a-4907-a3d5-c401f2296a53&language=en-us&market=FR&platformContext=ConsoleGen8%3BConsoleGen9&subscriptionContext=cfq7ttc0khs0"
@@ -76,33 +144,33 @@
         "url": "https://catalog.gamepass.com/sigls/v3?id=97c6c862-d28a-4907-a3d5-c401f2296a53&language=en-us&market=FR&platformContext=pc&subscriptionContext=cfq7ttc0khs0"
       },
       {
-        "count": 427,
+        "count": 424,
         "platform": "console",
-        "sourceCount": 427,
+        "sourceCount": 424,
         "status": "ok",
         "tier": "premium",
         "url": "https://catalog.gamepass.com/sigls/v3?id=09a72c0d-c466-426a-9580-b78955d8173a&language=en-us&market=FR&platformContext=ConsoleGen8%3BConsoleGen9&subscriptionContext=cfq7ttc0p85b"
       },
       {
-        "count": 403,
+        "count": 402,
         "platform": "pc",
-        "sourceCount": 403,
+        "sourceCount": 402,
         "status": "ok",
         "tier": "premium",
         "url": "https://catalog.gamepass.com/sigls/v3?id=09a72c0d-c466-426a-9580-b78955d8173a&language=en-us&market=FR&platformContext=pc&subscriptionContext=cfq7ttc0p85b"
       },
       {
-        "count": 98,
+        "count": 97,
         "platform": "console",
-        "sourceCount": 98,
+        "sourceCount": 97,
         "status": "ok",
         "tier": "essential",
         "url": "https://catalog.gamepass.com/sigls/v3?id=34031711-5a70-4196-bab7-45757dc2294e&language=en-us&market=FR&platformContext=ConsoleGen8%3BConsoleGen9&subscriptionContext=cfq7ttc0k5dj"
       },
       {
-        "count": 84,
+        "count": 85,
         "platform": "pc",
-        "sourceCount": 84,
+        "sourceCount": 85,
         "status": "ok",
         "tier": "essential",
         "url": "https://catalog.gamepass.com/sigls/v3?id=34031711-5a70-4196-bab7-45757dc2294e&language=en-us&market=FR&platformContext=pc&subscriptionContext=cfq7ttc0k5dj"
@@ -110,6 +178,6 @@
     ]
   },
   "state": "success",
-  "total": 721,
+  "total": 720,
   "warnings": []
 }
